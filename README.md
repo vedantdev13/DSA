@@ -1,3 +1,19 @@
 hey , everyOne i am vedant and i am from india 
 i am looking for Genrmany Based Company to work with 
 (also remote work is preferable for me ) 
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Array
+|  |
+| ------- |
+| [0413-arithmetic-slices](https://github.com/vedantdev13/DSA/tree/master/0413-arithmetic-slices) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0413-arithmetic-slices](https://github.com/vedantdev13/DSA/tree/master/0413-arithmetic-slices) |
+## Sliding Window
+|  |
+| ------- |
+| [0413-arithmetic-slices](https://github.com/vedantdev13/DSA/tree/master/0413-arithmetic-slices) |
+<!---LeetCode Topics End-->
